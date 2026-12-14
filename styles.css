@@ -551,16 +551,25 @@ input[type="submit"]:hover {
 /* =========================================
    ГАЛЕРЕЯ
    ========================================= */
+
 .regtangle_for_blenderphotos,
-#regtangle_for_blenderphotos_1,
+#regtangle_for_blenderphotos_1 {
+    display: block;
+    width: 780px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 30px;
+    margin: 30px auto;
+}
+
+/* Видео */
 #regtangle_for_blendervideo {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 780px;
     max-width: 90%;
-    height: 500px;
-    border-radius: 30px;
     margin: 30px auto;
 }
 
@@ -705,14 +714,22 @@ input[type="submit"]:hover {
     }
 
     /* Галерея */
-    .regtangle_for_blenderphotos,
-    #regtangle_for_blenderphotos_1,
-    #regtangle_for_blendervideo {
-        width: 90% !important;
-        height: auto !important;
-        aspect-ratio: 4 / 3;
-        margin: 20px auto !important;
-    }
+    /* Галерея */
+.regtangle_for_blenderphotos,
+#regtangle_for_blenderphotos_1 {
+    width: 90%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    margin: 20px auto;
+}
+
+#regtangle_for_blendervideo {
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+}
 
     #bio1, .biotxt, #audiozone, #factstxt {
         padding: 15px;
