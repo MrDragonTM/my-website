@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Галерея</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/css/lightgallery-bundle.min.css">
     <link rel="icon" href="img/iiKulibin.png">
 </head>
 <body>
@@ -36,15 +37,22 @@
 
     <h1 class="zagolovok">Галерея</h1>
 
-    <!-- Контейнеры под фото и видео -->
-    <div>
-        <img src="img/stand1.png" class="regtangle_for_blenderphotos" alt="stand1">
-    </div>
-    <div>
-        <img src="img/stand3.png" id="regtangle_for_blenderphotos_1" alt="stand3">
-    </div>
-    <div>
-        <img src="img/spotlight.png" class="regtangle_for_blenderphotos" alt="spotlight">
+    <div id="lightgallery">
+        <div>
+            <a href="img/stand1.png" aria-label="Открыть фотографию стенда 1">
+                <img src="img/stand1.png" class="regtangle_for_blenderphotos" alt="Стенд 1">
+            </a>
+        </div>
+        <div>
+            <a href="img/stand3.png" aria-label="Открыть фотографию стенда 3">
+                <img src="img/stand3.png" id="regtangle_for_blenderphotos_1" alt="Стенд 3">
+            </a>
+        </div>
+        <div>
+            <a href="img/spotlight.png" aria-label="Открыть фотографию прожектора">
+                <img src="img/spotlight.png" class="regtangle_for_blenderphotos" alt="Прожектор">
+            </a>
+        </div>
     </div>
 
     <div id="regtangle_for_blendervideo">
@@ -63,6 +71,7 @@
     </address>
     <p>© Все права защищены</p>
 </footer>
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/lightgallery.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
